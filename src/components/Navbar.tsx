@@ -54,7 +54,11 @@ export default function Navbar() {
           </a>
           <a
             href="#waitlist"
-            className="group inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-neon-green to-neon-cyan px-4 py-2 text-sm font-semibold text-ink-950 shadow-glow transition-transform hover:scale-[1.03]"
+            className="group inline-flex items-center gap-1.5 rounded-full bg-neon-green px-4 py-2 text-sm font-semibold text-ink-950 transition-transform hover:scale-[1.03]"
+            style={{
+              boxShadow:
+                "0 10px 30px -10px rgba(125,255,178,0.55), inset 0 0 0 1px rgba(255,255,255,0.45)",
+            }}
           >
             <Sparkles size={14} className="transition-transform group-hover:rotate-12" />
             Get early access

@@ -7,7 +7,7 @@ const STATS = [
     suffix: "%",
     label: "of dev time lost to CI triage",
     sub: "the floor is 15%, the ceiling is 30%+",
-    tone: "text-neon-amber",
+    tone: "text-white",
   },
   {
     value: 73,
@@ -21,14 +21,14 @@ const STATS = [
     suffix: ".2×",
     label: "engineers unblocked per fix",
     sub: "author + reviewers + branch-blocked teammates",
-    tone: "text-neon-cyan",
+    tone: "text-white",
   },
   {
     value: 0,
     suffix: "",
     label: "humans interrupted",
     sub: "for shallow lint, snapshot, import or env failures",
-    tone: "text-neon-magenta",
+    tone: "text-white",
   },
 ];
 
@@ -60,21 +60,22 @@ export default function Stats() {
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
-            transition={{ delay: i * 0.08, duration: 0.6 }}
-            className="gradient-border"
+            transition={{ delay: i * 0.06, duration: 0.6 }}
+            className="rounded-2xl border border-white/[0.08] bg-ink-900/60 p-6 backdrop-blur-xl"
           >
-            <div className="rounded-3xl bg-ink-900/70 p-6 backdrop-blur-xl">
-              <div className="flex items-baseline gap-1">
-                <Counter value={s.value} className={`font-display text-6xl font-semibold tracking-tight ${s.tone}`} />
-                <span className={`font-display text-3xl font-semibold ${s.tone}`}>
-                  {s.suffix}
-                </span>
-              </div>
-              <div className="mt-3 text-sm font-medium text-white/85">
-                {s.label}
-              </div>
-              <div className="mt-1 text-xs text-white/50">{s.sub}</div>
+            <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-white/35">
+              metric / {String(i + 1).padStart(2, "0")}
             </div>
+            <div className="mt-3 flex items-baseline gap-0.5">
+              <Counter value={s.value} className={`font-display text-6xl font-semibold tracking-[-0.04em] ${s.tone}`} />
+              <span className={`font-display text-3xl font-semibold ${s.tone}`}>
+                {s.suffix}
+              </span>
+            </div>
+            <div className="mt-3 text-sm font-medium text-white/80">
+              {s.label}
+            </div>
+            <div className="mt-1 text-xs text-white/45">{s.sub}</div>
           </motion.div>
         ))}
       </div>

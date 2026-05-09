@@ -48,17 +48,19 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1, duration: 0.6 }}
           href="#waitlist"
-          className="pill-glow group mb-7 inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium text-white/85 backdrop-blur"
+          className="group mb-8 inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-xs text-white/75 backdrop-blur"
           data-cursor="hover"
         >
-          <span className="relative flex h-2 w-2">
+          <span className="relative flex h-1.5 w-1.5">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-neon-green/80" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-neon-green" />
+            <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-neon-green" />
           </span>
-          <span className="font-mono tracking-wider">PRIVATE ALPHA</span>
-          <span className="text-white/40">·</span>
-          <span>Coming Q2 2026 — join the waitlist</span>
-          <ArrowRight size={12} className="transition-transform group-hover:translate-x-0.5" />
+          <span className="font-mono uppercase tracking-[0.2em] text-white/55">
+            Private alpha
+          </span>
+          <span className="text-white/15">/</span>
+          <span>Q2 2026 · join the waitlist</span>
+          <ArrowRight size={12} className="transition-transform group-hover:translate-x-0.5 text-white/55" />
         </motion.a>
 
         {/* Headline */}
@@ -91,9 +93,9 @@ export default function Hero() {
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.4, duration: 0.7 }}
-          className="mt-3 font-mono text-sm text-neon-green/90"
+          className="mt-3 font-mono text-[12px] uppercase tracking-[0.2em] text-white/40"
         >
-          From a 2-hour interruption to a 90-second self-healed event.
+          2-hour interruption  →  90-second self-healed event
         </motion.p>
 
         {/* CTAs */}

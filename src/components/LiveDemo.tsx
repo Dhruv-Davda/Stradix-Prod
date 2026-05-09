@@ -73,10 +73,10 @@ const SEQUENCE: Step[] = [
 
 const toneStyles: Record<Step["tone"], string> = {
   fail: "text-neon-red",
-  thinking: "text-neon-cyan",
-  fix: "text-neon-amber",
-  pr: "text-neon-violet",
-  rerun: "text-neon-cyan",
+  thinking: "text-white/85",
+  fix: "text-white/95",
+  pr: "text-white/95",
+  rerun: "text-white/85",
   merge: "text-neon-green",
 };
 
@@ -223,7 +223,7 @@ function PRPreview() {
     >
       <div className="rounded-[24px] bg-ink-900/80 p-5 backdrop-blur-xl">
         <div className="flex items-center gap-2">
-          <div className="flex h-7 w-7 items-center justify-center rounded-full bg-neon-violet/15 text-neon-violet">
+          <div className="flex h-7 w-7 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-white/80">
             <GitPullRequest size={14} />
           </div>
           <div className="font-mono text-[10px] uppercase tracking-widest text-white/45">
@@ -234,7 +234,10 @@ function PRPreview() {
           </div>
         </div>
         <h3 className="mt-3 font-display text-lg font-semibold leading-snug">
-          🤖 Auto-fix: await missing in <code className="rounded bg-white/5 px-1.5 py-0.5 font-mono text-[13px] text-neon-magenta">fetchUser()</code>
+          Auto-fix: await missing in{" "}
+          <code className="rounded bg-white/[0.06] px-1.5 py-0.5 font-mono text-[13px] text-white/85">
+            fetchUser()
+          </code>
         </h3>
         <div className="mt-3 grid grid-cols-3 gap-2 text-center">
           <Stat label="files" value="1" />
@@ -267,7 +270,7 @@ function Stat({
 }) {
   const colorMap = {
     green: "text-neon-green",
-    cyan: "text-neon-cyan",
+    cyan: "text-white",
   } as const;
   return (
     <div className="rounded-xl border border-white/10 bg-white/[0.03] py-2">
@@ -291,7 +294,7 @@ function SlackPreview() {
       className="glass relative overflow-hidden rounded-2xl p-4"
     >
       <div className="flex items-start gap-3">
-        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-neon-green to-neon-cyan text-ink-950">
+        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-neon-green text-ink-950 shadow-[0_8px_24px_-8px_rgba(125,255,178,0.6)]">
           <Bot size={18} />
         </div>
         <div className="flex-1 text-sm">

@@ -1,18 +1,18 @@
-import { Sparkles, Zap, GitMerge, Bot, ShieldCheck, Activity } from "lucide-react";
-
 const items = [
-  { icon: Zap, text: "AUTO-FIX" },
-  { icon: GitMerge, text: "SELF-HEAL" },
-  { icon: Bot, text: "AGENTIC CI" },
-  { icon: ShieldCheck, text: "ZERO BROKEN BUILDS" },
-  { icon: Activity, text: "90s AVG FIX TIME" },
-  { icon: Sparkles, text: "GREEN BY DEFAULT" },
+  "AUTO-FIX",
+  "SELF-HEAL",
+  "AGENTIC CI",
+  "ZERO BROKEN BUILDS",
+  "90s AVG FIX TIME",
+  "GREEN BY DEFAULT",
+  "ROOT-CAUSE AWARE",
+  "AUDIT-TRAILED",
 ];
 
 export default function Marquee() {
   const stream = [...items, ...items, ...items];
   return (
-    <div className="relative overflow-hidden border-y border-white/10 bg-gradient-to-r from-ink-950 via-ink-900 to-ink-950 py-5">
+    <div className="relative overflow-hidden border-y border-white/[0.06] bg-ink-950/80 py-5">
       <div
         className="pointer-events-none absolute inset-y-0 left-0 z-10 w-32 bg-gradient-to-r from-ink-950 to-transparent"
         aria-hidden
@@ -21,14 +21,13 @@ export default function Marquee() {
         className="pointer-events-none absolute inset-y-0 right-0 z-10 w-32 bg-gradient-to-l from-ink-950 to-transparent"
         aria-hidden
       />
-      <div className="flex w-max animate-marquee items-center gap-12 will-change-transform">
+      <div className="flex w-max animate-marquee items-center gap-10 will-change-transform">
         {stream.map((it, i) => (
-          <div key={i} className="flex items-center gap-3 px-2">
-            <it.icon size={16} className="text-neon-green" />
-            <span className="font-display text-2xl font-semibold tracking-[0.18em] text-white/85">
-              {it.text}
+          <div key={i} className="flex items-center gap-10 px-2">
+            <span className="font-display text-2xl font-medium tracking-[0.18em] text-white/55">
+              {it}
             </span>
-            <span className="text-neon-magenta">✦</span>
+            <span className="text-white/15">/</span>
           </div>
         ))}
       </div>

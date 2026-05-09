@@ -29,11 +29,10 @@ export default function Waitlist() {
       id="waitlist"
       className="relative z-10 mx-auto w-full max-w-7xl px-6 py-32"
     >
-      <div className="gradient-border relative overflow-hidden">
-        <div className="relative overflow-hidden rounded-[28px] bg-ink-900/80 px-6 py-16 backdrop-blur-xl md:px-16 md:py-24">
-          {/* Aurora wash */}
-          <div className="pointer-events-none absolute -top-32 left-1/2 h-[40rem] w-[40rem] -translate-x-1/2 rounded-full bg-neon-green/20 blur-[140px]" />
-          <div className="pointer-events-none absolute -bottom-40 right-0 h-[30rem] w-[30rem] rounded-full bg-neon-magenta/20 blur-[140px]" />
+      <div className="relative overflow-hidden rounded-[28px] border border-white/[0.08] bg-ink-900/70 px-6 py-16 backdrop-blur-xl md:px-16 md:py-24">
+        <div className="relative">
+          {/* Single emerald wash */}
+          <div className="pointer-events-none absolute -top-40 left-1/2 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-neon-green/[0.08] blur-[140px]" />
 
           {/* Grid */}
           <div
@@ -65,10 +64,9 @@ export default function Waitlist() {
               className="mt-5 font-display font-semibold leading-[0.98] tracking-tight"
               style={{ fontSize: "clamp(2.4rem, 7vw, 5.6rem)" }}
             >
-              Stop fixing your{" "}
-              <span className="neon-text-shimmer">red builds.</span>
+              Stop fixing your <span className="text-white/35">red builds.</span>
               <br />
-              Let Stradix do it.
+              <span className="italic font-medium">Let Stradix do it.</span>
             </motion.h2>
 
             <motion.p
@@ -178,8 +176,8 @@ export default function Waitlist() {
 }
 
 function Confetti() {
-  const pieces = Array.from({ length: 22 }).map((_, i) => i);
-  const colors = ["#00ff9c", "#00e5ff", "#ff2bd6", "#9d4dff", "#ffb74a"];
+  const pieces = Array.from({ length: 14 }).map((_, i) => i);
+  const colors = ["#7dffb2", "#7dffb2", "#ffffff", "#cdfde0"];
   return (
     <div className="pointer-events-none absolute inset-0 -z-0 overflow-visible">
       {pieces.map((i) => {
