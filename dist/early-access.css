@@ -1,0 +1,41 @@
+stradix-early-access { display: block; position: relative; z-index: 10; }
+.early-access { max-width: 1280px; margin: 0 auto; padding: 96px 24px 128px; scroll-margin-top: 96px; }
+.early-access-panel { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; padding: 64px; border: 1px solid #ffffff14; border-radius: 28px; background: radial-gradient(ellipse at 0 100%, #7dffb20d, transparent 65%), #080c12ed; backdrop-filter: blur(24px); }
+.early-access-copy h2 { margin: 24px 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(40px, 4.5vw, 62px); font-weight: 600; line-height: 1.06; letter-spacing: -.045em; }
+.early-access-copy h2 span { color: #7dffb2; }
+.early-access-copy > p { max-width: 380px; color: #ffffffa6; font-size: 16px; line-height: 1.8; }
+.early-access-detail { display: flex; align-items: center; gap: 12px; margin-top: 36px; color: #ffffff8c; font-size: 12px; }
+.early-access-detail span { color: #7dffb2; font-size: 22px; }
+.early-access-card { min-width: 0; border: 1px solid #ffffff14; border-radius: 20px; padding: 32px; background: #ffffff03; }
+.early-access-card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 500; letter-spacing: -.03em; }
+.early-access-intro { margin-top: 6px; margin-bottom: 28px; font-size: 13px; color: #ffffff8c; }
+.early-access label { display: block; margin: 18px 0 8px; font-size: 12px; font-weight: 500; color: #ffffffbf; }
+.early-access input, .early-access select { display: block; width: 100%; min-width: 0; height: 50px; padding: 0 14px; border: 1px solid #ffffff1f; border-radius: 10px; background: #ffffff06; color: #fff; font: inherit; font-size: 16px; color-scheme: dark; transition: border-color .2s, box-shadow .2s; cursor: auto; }
+.early-access input::placeholder { color: #ffffff59; }
+.early-access select { cursor: pointer; }
+.early-access select:invalid { color: #ffffff80; }
+.early-access select option { background: #0c1118; color: #fff; }
+.early-access input:focus, .early-access select:focus { outline: none; border-color: #7dffb299; box-shadow: 0 0 0 3px #7dffb21a; }
+.early-access button { cursor: pointer; }
+.early-access button:focus-visible { outline: 2px solid #7dffb2; outline-offset: 4px; }
+.early-access-submit { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; min-height: 50px; margin-top: 24px; border-radius: 10px; background: #7dffb2; color: #03040a; font-size: 14px; font-weight: 600; transition: background .2s; }
+.early-access-submit:hover { background: #a0ffc8; }
+.early-access-submit span { font-size: 20px; }
+.early-access-note { margin-top: 14px; text-align: center; font-size: 11px; line-height: 1.6; color: #ffffff80; }
+.early-access [hidden] { display: none; }
+.early-access-success { padding: 48px 0; text-align: center; }
+.early-access-check { display: grid; place-items: center; width: 60px; height: 60px; margin: 0 auto 24px; border: 1px solid #7dffb24d; border-radius: 50%; background: #7dffb20d; color: #7dffb2; font-size: 28px; }
+.early-access-success p { margin: 16px 0 28px; color: #ffffffa6; font-size: 14px; line-height: 1.8; }
+.early-access-reset { color: #7dffb2; font-size: 13px; }
+@media (max-width: 900px) {
+  .early-access-panel { gap: 32px; padding: 32px; }
+  .early-access-card { padding: 24px; }
+}
+@media (max-width: 680px) {
+  .early-access { padding: 64px 16px 80px; }
+  .early-access-panel { grid-template-columns: 1fr; gap: 32px; padding: 28px 20px; border-radius: 24px; }
+  .early-access-copy h2 { font-size: 42px; }
+  .early-access-copy > p { font-size: 14px; }
+  .early-access-detail { margin-top: 20px; }
+  .early-access-card { padding: 24px 18px; }
+}
